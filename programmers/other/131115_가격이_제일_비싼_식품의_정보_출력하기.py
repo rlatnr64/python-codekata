@@ -2,14 +2,8 @@
 # 프로그래머스 (unknown)
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/131115
 # 작성자: 김수인
-# 작성일: 2026. 01. 20. 11:26:45
+# 작성일: 2026. 12. 01. 16:11:35
 
-SELECT
-    PRODUCT_ID,
-    PRODUCT_NAME,
-    PRODUCT_CD,
-    CATEGORY,
-    PRICE
+SELECT *
 FROM FOOD_PRODUCT
-ORDER BY PRICE DESC
-LIMIT 1;
+WHERE PRICE = (SELECT MAX(PRICE) FROM FOOD_PRODUCT)
