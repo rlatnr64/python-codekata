@@ -3,8 +3,8 @@
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/120847
 # 알고리즘: 기초
 # 작성자: 김수인
-# 작성일: 2026. 01. 27. 23:20:23
+# 작성일: 2026. 12. 01. 16:36:04
 
 def solution(numbers):
-    numbers = sorted(numbers, reverse=True)
-    return numbers[0] * numbers[1]
+    answer = sorted(numbers)[-1] * sorted(numbers)[-2]
+    return answer
