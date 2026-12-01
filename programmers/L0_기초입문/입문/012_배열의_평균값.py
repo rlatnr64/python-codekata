@@ -3,8 +3,7 @@
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/120817
 # 알고리즘: 기초
 # 작성자: 김수인
-# 작성일: 2026. 01. 21. 11:32:07
+# 작성일: 2026. 12. 01. 16:54:22
 
 def solution(numbers):
-    total = sum(numbers) / len(numbers)
-    return total
+    return sum(numbers) / len(numbers)
