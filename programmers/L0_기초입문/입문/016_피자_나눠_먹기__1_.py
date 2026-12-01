@@ -3,10 +3,10 @@
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/120814
 # 알고리즘: 기초
 # 작성자: 김수인
-# 작성일: 2026. 01. 26. 23:43:36
+# 작성일: 2026. 12. 01. 16:47:28
 
 def solution(n):
-    if  n % 7 == 0:
+    if n % 7 == 0:
         return n // 7
     else:
         return (n // 7) + 1
