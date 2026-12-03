@@ -3,11 +3,11 @@
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/120889
 # 알고리즘: 기초
 # 작성자: 김수인
-# 작성일: 2026. 01. 29. 00:46:54
+# 작성일: 2026. 12. 03. 16:56:29
 
 def solution(sides):
-    sided = sorted(sides, reverse=True)
-    if sided[0] < sided[1] + sided[2]:
+    sides.sort()
+    if sides[0] + sides[1] > sides[-1]:
         return 1
     else:
         return 2
