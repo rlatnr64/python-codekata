@@ -3,7 +3,7 @@
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/120833
 # 알고리즘: 기초
 # 작성자: 김수인
-# 작성일: 2026. 01. 29. 23:21:11
+# 작성일: 2026. 12. 03. 16:59:18
 
 def solution(numbers, num1, num2):
     answer = numbers[num1:num2+1]
