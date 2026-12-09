@@ -2,7 +2,7 @@
 # 프로그래머스 (unknown)
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/151136
 # 작성자: 김수인
-# 작성일: 2026. 12. 09. 18:24:24
+# 작성일: 2026. 12. 09. 18:24:36
 
 SELECT ROUND(AVG(DAILY_FEE)) AS AVERAGE_FEE
 FROM CAR_RENTAL_COMPANY_CAR
