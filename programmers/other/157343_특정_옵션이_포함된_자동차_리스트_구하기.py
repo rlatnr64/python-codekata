@@ -2,13 +2,9 @@
 # 프로그래머스 (unknown)
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/157343
 # 작성자: 김수인
-# 작성일: 2026. 01. 22. 11:02:55
+# 작성일: 2026. 12. 10. 17:17:19
 
-SELECT
-    CAR_ID,
-    CAR_TYPE,
-    DAILY_FEE,
-    OPTIONS
+SELECT *
 FROM CAR_RENTAL_COMPANY_CAR
-WHERE OPTIONS LIKE "%네비게이션%"
-ORDER BY CAR_ID DESC;
+WHERE OPTIONS LIKE '%네비게이션%'
+ORDER BY CAR_ID DESC
