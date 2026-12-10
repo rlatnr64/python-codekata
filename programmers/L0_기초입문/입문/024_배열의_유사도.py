@@ -3,12 +3,12 @@
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/120903
 # 알고리즘: 기초
 # 작성자: 김수인
-# 작성일: 2026. 02. 02. 21:32:09
+# 작성일: 2026. 12. 10. 17:22:42
 
 def solution(s1, s2):
-    total = 0
+    answer = 0
     for i in s1:
         for j in s2:
             if i == j:
-                total += 1
-    return total
+                answer += 1
+    return answer
