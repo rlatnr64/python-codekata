@@ -2,12 +2,11 @@
 # 프로그래머스 (unknown)
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/59040
 # 작성자: 김수인
-# 작성일: 2026. 01. 26. 23:32:17
+# 작성일: 2026. 12. 23. 17:32:57
 
-SELECT
+SELECT 
     ANIMAL_TYPE,
-    COUNT(ANIMAL_TYPE) AS count
+    COUNT(*) AS count
 FROM ANIMAL_INS
 GROUP BY ANIMAL_TYPE
-ORDER BY ANIMAL_TYPE ASC;
-
+ORDER BY ANIMAL_TYPE
