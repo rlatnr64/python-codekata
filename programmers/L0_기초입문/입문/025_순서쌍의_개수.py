@@ -3,18 +3,11 @@
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/120836
 # 알고리즘: 기초
 # 작성자: 김수인
-# 작성일: 2026. 02. 03. 23:02:10
+# 작성일: 2026. 12. 23. 18:09:25
 
 def solution(n):
-    answer = 0
-    i = 1
-    
-    while i * i <= n:
+    answer = 0 
+    for i in range(1, n+1):
         if n % i == 0:
-            if i == n // i:
-                answer += 1
-            else:
-                answer += 2
-        i += 1
-        
+            answer += 1
     return answer
