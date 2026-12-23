@@ -3,7 +3,7 @@
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/120836
 # 알고리즘: 기초
 # 작성자: 김수인
-# 작성일: 2026. 12. 23. 18:09:25
+# 작성일: 2026. 12. 23. 18:11:41
 
 def solution(n):
     answer = 0 
