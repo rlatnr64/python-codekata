@@ -3,11 +3,11 @@
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/120905
 # 알고리즘: 기초
 # 작성자: 김수인
-# 작성일: 2026. 02. 04. 18:55:52
+# 작성일: 2026. 12. 28. 18:00:39
 
 def solution(n, numlist):
     answer = []
     for i in numlist:
         if i % n == 0:
-            answer.append(i)
+            answer += [i]
     return answer
