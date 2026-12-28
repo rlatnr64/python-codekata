@@ -3,10 +3,11 @@
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/120854
 # 알고리즘: 기초
 # 작성자: 김수인
-# 작성일: 2026. 02. 05. 09:54:59
+# 작성일: 2026. 12. 28. 18:14:07
 
 def solution(strlist):
     answer = []
     for i in strlist:
-        answer.append(len(i))
+        i = len(i)
+        answer += [i]
     return answer
