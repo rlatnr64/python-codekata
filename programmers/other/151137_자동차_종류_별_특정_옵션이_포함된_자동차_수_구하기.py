@@ -2,12 +2,15 @@
 # 프로그래머스 (unknown)
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/151137
 # 작성자: 김수인
-# 작성일: 2026. 01. 29. 00:37:17
+# 작성일: 2026. 12. 28. 17:56:36
 
 SELECT
     CAR_TYPE,
     COUNT(*) AS CARS
 FROM CAR_RENTAL_COMPANY_CAR
-WHERE OPTIONS LIKE ('%통풍시트%') OR OPTIONS LIKE ('%열선시트%') OR OPTIONS LIKE ('%가죽시트%')
+WHERE 
+    OPTIONS LIKE '%통풍시트%'
+    OR OPTIONS LIKE '%열선시트%'
+    OR OPTIONS LIKE '%가죽시트%'
 GROUP BY CAR_TYPE
-ORDER BY CAR_TYPE ASC;
+ORDER BY CAR_TYPE
