@@ -3,7 +3,9 @@
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/120819
 # 알고리즘: 기초
 # 작성자: 김수인
-# 작성일: 2026. 02. 06. 14:50:29
+# 작성일: 2026. 12. 29. 17:09:18
 
 def solution(money):
-    return (money // 5500, money % 5500)
+    a = money // 5500
+    answer = [a,money-(a*5500) ]
+    return answer
