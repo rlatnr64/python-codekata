@@ -2,7 +2,7 @@
 # 프로그래머스 (unknown)
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/144855
 # 작성자: 김수인
-# 작성일: 2026. 12. 29. 16:05:14
+# 작성일: 2026. 12. 29. 16:05:53
 
 SELECT
     B.CATEGORY,
