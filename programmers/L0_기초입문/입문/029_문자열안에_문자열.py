@@ -3,7 +3,7 @@
 # 문제 링크: https://school.programmers.co.kr/learn/courses/30/lessons/120908
 # 알고리즘: 기초
 # 작성자: 김수인
-# 작성일: 2026. 02. 10. 17:00:45
+# 작성일: 2026. 12. 29. 17:38:30
 
 def solution(str1, str2):
     if str2 in str1:
